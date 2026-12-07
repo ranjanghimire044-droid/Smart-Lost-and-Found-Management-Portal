@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindIt - Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header>
+        <div class="logo">
+            <h1>🔎 FindIt</h1>
+            <p>Smart Lost & Found Portal</p>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#report">Report Item</a>
+            <a href="#browse">Browse Items</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div>
+            <p class="tagline">LOST SOMETHING? LET'S FIND IT.</p>
+
+            <h2>
+                Help Lost Items<br>
+                <span>Find Their Way Home.</span>
+            </h2>
+
+            <p>
+                Report lost belongings, share found items
+                and help people in your community.
+            </p>
+
+            <a href="#report" class="button">Report an Item</a>
+        </div>
+
+        <div class="hero-picture">
+            🎒 🔑 📱
+        </div>
+    </section>
+
+    <!-- Dashboard -->
+    <section class="stats">
+
+        <div>
+            <h2 id="totalCount">0</h2>
+            <p>Total Reports</p>
+        </div>
+
+        <div>
+            <h2 id="lostCount">0</h2>
+            <p>Lost Items</p>
+        </div>
+
+        <div>
+            <h2 id="foundCount">0</h2>
+            <p>Found Items</p>
+        </div>
+
+        <div>
+            <h2 id="doneCount">0</h2>
+            <p>Resolved Items</p>
+        </div>
+
+    </section>
+
+    <main>
+
+        <!-- Report Form -->
+        <section class="section" id="report">
+
+            <div class="heading">
+                <h2>Report a Lost or Found Item</h2>
+                <p>Enter the details of your item below.</p>
+            </div>
+
+            <form id="itemForm">
+
+                <div class="form-grid">
+
+                    <label>Report Type
+                        <select id="itemType" required>
+                            <option value="Lost">I Lost an Item</option>
+                            <option value="Found">I Found an Item</option>
+                        </select>
+                    </label>
+
+                    <label>Item Name
+                        <input type="text" id="itemName"
+                            placeholder="Example: Black Wallet" required>
+                    </label>
+
+                    <label>Category
+                        <select id="itemCategory" required>
+                            <option value="">Select Category</option>
+                            <option>Electronics</option>
+                            <option>Documents</option>
+                            <option>Bags</option>
+                            <option>Keys</option>
+                            <option>Clothing</option>
+                            <option>Accessories</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+
+                    <label>Location
+                        <input type="text" id="itemLocation"
+                            placeholder="Where was it lost or found?" required>
+                    </label>
+
+                    <label>Date
+                        <input type="date" id="itemDate" required>
+                    </label>
+
+                    <label>Contact Information
+                        <input type="text" id="itemContact"
+                            placeholder="Email or Phone Number" required>
+                    </label>
+
+                    <label class="full">
+                        Description
+                        <textarea id="itemDescription" rows="3"
+                            placeholder="Describe the item..."
+                            required></textarea>
+                    </label>
+
+                </div>
+
+                <div class="form-bottom">
+                    <p id="message"></p>
+
+                    <button type="submit" class="button">
+                        Submit Report
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <!-- Browse Items -->
+        <section class="section" id="browse">
+
+            <div class="heading">
+                <h2>Browse Items</h2>
+                <p>View all lost and found item reports.</p>
+            </div>
+
+            <p id="resultCount"></p>
+
+            <div id="itemList" class="item-grid"></div>
+
+            <p id="noItems" class="empty">
+                No items reported yet.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <h3>FindIt - Smart Lost & Found Portal</h3>
+
+        <p>
+            A First Year BScSE Web Development Project.
+            Made with HTML, CSS and JavaScript.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
